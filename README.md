@@ -45,4 +45,4 @@ Changing `T` also changes the length of the music. The clip stays at 7 seconds, 
 
 ## Credits
 
-Christoph Grünberger, 2026. Code written with Claude.
+Christoph Grünberger, 2026.  
